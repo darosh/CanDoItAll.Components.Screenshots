@@ -1,0 +1,586 @@
+{
+  "generatedAtUtc": "2026-08-13T10:58:53.336Z",
+  "against": "screenshots_2026-08-13_10-49",
+  "results": [
+    {
+      "key": "desktop_light_default/home",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 72.09,
+      "diffCount": 3497199,
+      "totalPixels": 1486080,
+      "baselineFile": "baseline/desktop_light_default/home.png",
+      "diffFile": "diff/desktop_light_default/home.png"
+    },
+    {
+      "key": "desktop_dark_default/home",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 99.6,
+      "diffCount": 4831950,
+      "totalPixels": 1486080,
+      "baselineFile": "baseline/desktop_dark_default/home.png",
+      "diffFile": "diff/desktop_dark_default/home.png"
+    },
+    {
+      "key": "tablet_light_default/home",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 74.25,
+      "diffCount": 2693028,
+      "totalPixels": 1026048,
+      "baselineFile": "baseline/tablet_light_default/home.png",
+      "diffFile": "diff/tablet_light_default/home.png"
+    },
+    {
+      "key": "tablet_dark_default/home",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 99.65,
+      "diffCount": 3614474,
+      "totalPixels": 1026048,
+      "baselineFile": "baseline/tablet_dark_default/home.png",
+      "diffFile": "diff/tablet_dark_default/home.png"
+    },
+    {
+      "key": "desktop_light_default/foundations",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 56.02,
+      "diffCount": 3155057,
+      "totalPixels": 5631840,
+      "baselineFile": "baseline/desktop_light_default/foundations.png",
+      "diffFile": "diff/desktop_light_default/foundations.png"
+    },
+    {
+      "key": "desktop_dark_default/foundations",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 98.76,
+      "diffCount": 5562003,
+      "totalPixels": 5631840,
+      "baselineFile": "baseline/desktop_dark_default/foundations.png",
+      "diffFile": "diff/desktop_dark_default/foundations.png"
+    },
+    {
+      "key": "tablet_light_default/foundations",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 60.66,
+      "diffCount": 2488950,
+      "totalPixels": 4103168,
+      "baselineFile": "baseline/tablet_light_default/foundations.png",
+      "diffFile": "diff/tablet_light_default/foundations.png"
+    },
+    {
+      "key": "tablet_dark_default/foundations",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 98.55,
+      "diffCount": 4043681,
+      "totalPixels": 4103168,
+      "baselineFile": "baseline/tablet_dark_default/foundations.png",
+      "diffFile": "diff/tablet_dark_default/foundations.png"
+    },
+    {
+      "key": "desktop_light_default/inputs",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 60.14,
+      "diffCount": 5747709,
+      "totalPixels": 9557280,
+      "baselineFile": "baseline/desktop_light_default/inputs.png",
+      "diffFile": "diff/desktop_light_default/inputs.png"
+    },
+    {
+      "key": "desktop_dark_default/inputs",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 96.94,
+      "diffCount": 9264401,
+      "totalPixels": 9557280,
+      "baselineFile": "baseline/desktop_dark_default/inputs.png",
+      "diffFile": "diff/desktop_dark_default/inputs.png"
+    },
+    {
+      "key": "tablet_light_default/inputs",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 56.97,
+      "diffCount": 3906682,
+      "totalPixels": 6857728,
+      "baselineFile": "baseline/tablet_light_default/inputs.png",
+      "diffFile": "diff/tablet_light_default/inputs.png"
+    },
+    {
+      "key": "tablet_dark_default/inputs",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 95.66,
+      "diffCount": 6559946,
+      "totalPixels": 6857728,
+      "baselineFile": "baseline/tablet_dark_default/inputs.png",
+      "diffFile": "diff/tablet_dark_default/inputs.png"
+    },
+    {
+      "key": "desktop_light_default/actions",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 31.1,
+      "diffCount": 1130057,
+      "totalPixels": 3633120,
+      "baselineFile": "baseline/desktop_light_default/actions.png",
+      "diffFile": "diff/desktop_light_default/actions.png"
+    },
+    {
+      "key": "desktop_dark_default/actions",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 98.18,
+      "diffCount": 3567075,
+      "totalPixels": 3633120,
+      "baselineFile": "baseline/desktop_dark_default/actions.png",
+      "diffFile": "diff/desktop_dark_default/actions.png"
+    },
+    {
+      "key": "tablet_light_default/actions",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 33.14,
+      "diffCount": 852912,
+      "totalPixels": 2573312,
+      "baselineFile": "baseline/tablet_light_default/actions.png",
+      "diffFile": "diff/tablet_light_default/actions.png"
+    },
+    {
+      "key": "tablet_dark_default/actions",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 97.65,
+      "diffCount": 2512860,
+      "totalPixels": 2573312,
+      "baselineFile": "baseline/tablet_dark_default/actions.png",
+      "diffFile": "diff/tablet_dark_default/actions.png"
+    },
+    {
+      "key": "desktop_light_default/navigation",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 60.6,
+      "diffCount": 5454653,
+      "totalPixels": 9001440,
+      "baselineFile": "baseline/desktop_light_default/navigation.png",
+      "diffFile": "diff/desktop_light_default/navigation.png"
+    },
+    {
+      "key": "desktop_dark_default/navigation",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 99.01,
+      "diffCount": 8912745,
+      "totalPixels": 9001440,
+      "baselineFile": "baseline/desktop_dark_default/navigation.png",
+      "diffFile": "diff/desktop_dark_default/navigation.png"
+    },
+    {
+      "key": "tablet_light_default/navigation",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 60.71,
+      "diffCount": 4045537,
+      "totalPixels": 6663168,
+      "baselineFile": "baseline/tablet_light_default/navigation.png",
+      "diffFile": "diff/tablet_light_default/navigation.png"
+    },
+    {
+      "key": "tablet_dark_default/navigation",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 98.61,
+      "diffCount": 6570732,
+      "totalPixels": 6663168,
+      "baselineFile": "baseline/tablet_dark_default/navigation.png",
+      "diffFile": "diff/tablet_dark_default/navigation.png"
+    },
+    {
+      "key": "desktop_light_default/feedback",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 52.26,
+      "diffCount": 2984513,
+      "totalPixels": 5711040,
+      "baselineFile": "baseline/desktop_light_default/feedback.png",
+      "diffFile": "diff/desktop_light_default/feedback.png"
+    },
+    {
+      "key": "desktop_dark_default/feedback",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 99.15,
+      "diffCount": 5662461,
+      "totalPixels": 5711040,
+      "baselineFile": "baseline/desktop_dark_default/feedback.png",
+      "diffFile": "diff/desktop_dark_default/feedback.png"
+    },
+    {
+      "key": "tablet_light_default/feedback",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 49.75,
+      "diffCount": 2059313,
+      "totalPixels": 4139008,
+      "baselineFile": "baseline/tablet_light_default/feedback.png",
+      "diffFile": "diff/tablet_light_default/feedback.png"
+    },
+    {
+      "key": "tablet_dark_default/feedback",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 99.01,
+      "diffCount": 4097881,
+      "totalPixels": 4139008,
+      "baselineFile": "baseline/tablet_dark_default/feedback.png",
+      "diffFile": "diff/tablet_dark_default/feedback.png"
+    },
+    {
+      "key": "desktop_light_default/layout",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 58.15,
+      "diffCount": 5242350,
+      "totalPixels": 9015840,
+      "baselineFile": "baseline/desktop_light_default/layout.png",
+      "diffFile": "diff/desktop_light_default/layout.png"
+    },
+    {
+      "key": "desktop_dark_default/layout",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 95.96,
+      "diffCount": 8651723,
+      "totalPixels": 9015840,
+      "baselineFile": "baseline/desktop_dark_default/layout.png",
+      "diffFile": "diff/desktop_dark_default/layout.png"
+    },
+    {
+      "key": "tablet_light_default/layout",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 55.9,
+      "diffCount": 3642590,
+      "totalPixels": 6515712,
+      "baselineFile": "baseline/tablet_light_default/layout.png",
+      "diffFile": "diff/tablet_light_default/layout.png"
+    },
+    {
+      "key": "tablet_dark_default/layout",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 94.95,
+      "diffCount": 6186476,
+      "totalPixels": 6515712,
+      "baselineFile": "baseline/tablet_dark_default/layout.png",
+      "diffFile": "diff/tablet_dark_default/layout.png"
+    },
+    {
+      "key": "desktop_light_default/data-display",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 30.53,
+      "diffCount": 1174982,
+      "totalPixels": 3849120,
+      "baselineFile": "baseline/desktop_light_default/data-display.png",
+      "diffFile": "diff/desktop_light_default/data-display.png"
+    },
+    {
+      "key": "desktop_dark_default/data-display",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 89.33,
+      "diffCount": 3438564,
+      "totalPixels": 3849120,
+      "baselineFile": "baseline/desktop_dark_default/data-display.png",
+      "diffFile": "diff/desktop_dark_default/data-display.png"
+    },
+    {
+      "key": "tablet_light_default/data-display",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 27.96,
+      "diffCount": 762371,
+      "totalPixels": 2726912,
+      "baselineFile": "baseline/tablet_light_default/data-display.png",
+      "diffFile": "diff/tablet_light_default/data-display.png"
+    },
+    {
+      "key": "tablet_dark_default/data-display",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 89.27,
+      "diffCount": 2434244,
+      "totalPixels": 2726912,
+      "baselineFile": "baseline/tablet_dark_default/data-display.png",
+      "diffFile": "diff/tablet_dark_default/data-display.png"
+    },
+    {
+      "key": "desktop_light_default/charts",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 21.75,
+      "diffCount": 709192,
+      "totalPixels": 3163680,
+      "baselineFile": "baseline/desktop_light_default/charts.png",
+      "diffFile": "diff/desktop_light_default/charts.png"
+    },
+    {
+      "key": "desktop_dark_default/charts",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 72.81,
+      "diffCount": 2373634,
+      "totalPixels": 3163680,
+      "baselineFile": "baseline/desktop_dark_default/charts.png",
+      "diffFile": "diff/desktop_dark_default/charts.png"
+    },
+    {
+      "key": "tablet_light_default/charts",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 30.5,
+      "diffCount": 775300,
+      "totalPixels": 2327552,
+      "baselineFile": "baseline/tablet_light_default/charts.png",
+      "diffFile": "diff/tablet_light_default/charts.png"
+    },
+    {
+      "key": "tablet_dark_default/charts",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 68.17,
+      "diffCount": 1732702,
+      "totalPixels": 2327552,
+      "baselineFile": "baseline/tablet_dark_default/charts.png",
+      "diffFile": "diff/tablet_dark_default/charts.png"
+    },
+    {
+      "key": "desktop_light_default/mermaid",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 11.22,
+      "diffCount": 1169012,
+      "totalPixels": 10234080,
+      "baselineFile": "baseline/desktop_light_default/mermaid.png",
+      "diffFile": "diff/desktop_light_default/mermaid.png"
+    },
+    {
+      "key": "desktop_dark_default/mermaid",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 62.51,
+      "diffCount": 6513215,
+      "totalPixels": 10234080,
+      "baselineFile": "baseline/desktop_dark_default/mermaid.png",
+      "diffFile": "diff/desktop_dark_default/mermaid.png"
+    },
+    {
+      "key": "tablet_light_default/mermaid",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 15.81,
+      "diffCount": 1208717,
+      "totalPixels": 7393280,
+      "baselineFile": "baseline/tablet_light_default/mermaid.png",
+      "diffFile": "diff/tablet_light_default/mermaid.png"
+    },
+    {
+      "key": "tablet_dark_default/mermaid",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 55.32,
+      "diffCount": 4229939,
+      "totalPixels": 7393280,
+      "baselineFile": "baseline/tablet_dark_default/mermaid.png",
+      "diffFile": "diff/tablet_dark_default/mermaid.png"
+    },
+    {
+      "key": "desktop_light_default/qr-code",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 24.76,
+      "diffCount": 664530,
+      "totalPixels": 2194560,
+      "baselineFile": "baseline/desktop_light_default/qr-code.png",
+      "diffFile": "diff/desktop_light_default/qr-code.png"
+    },
+    {
+      "key": "desktop_dark_default/qr-code",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 96.01,
+      "diffCount": 2577145,
+      "totalPixels": 2194560,
+      "baselineFile": "baseline/desktop_dark_default/qr-code.png",
+      "diffFile": "diff/desktop_dark_default/qr-code.png"
+    },
+    {
+      "key": "tablet_light_default/qr-code",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 33.38,
+      "diffCount": 517443,
+      "totalPixels": 1550336,
+      "baselineFile": "baseline/tablet_light_default/qr-code.png",
+      "diffFile": "diff/tablet_light_default/qr-code.png"
+    },
+    {
+      "key": "tablet_dark_default/qr-code",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 93.34,
+      "diffCount": 1447101,
+      "totalPixels": 1550336,
+      "baselineFile": "baseline/tablet_dark_default/qr-code.png",
+      "diffFile": "diff/tablet_dark_default/qr-code.png"
+    },
+    {
+      "key": "desktop_light_default/overlays",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 36.49,
+      "diffCount": 1636319,
+      "totalPixels": 4484160,
+      "baselineFile": "baseline/desktop_light_default/overlays.png",
+      "diffFile": "diff/desktop_light_default/overlays.png"
+    },
+    {
+      "key": "desktop_dark_default/overlays",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 98.65,
+      "diffCount": 4423434,
+      "totalPixels": 4484160,
+      "baselineFile": "baseline/desktop_dark_default/overlays.png",
+      "diffFile": "diff/desktop_dark_default/overlays.png"
+    },
+    {
+      "key": "tablet_light_default/overlays",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 33.76,
+      "diffCount": 1066062,
+      "totalPixels": 3158016,
+      "baselineFile": "baseline/tablet_light_default/overlays.png",
+      "diffFile": "diff/tablet_light_default/overlays.png"
+    },
+    {
+      "key": "tablet_dark_default/overlays",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 95.73,
+      "diffCount": 3023306,
+      "totalPixels": 3158016,
+      "baselineFile": "baseline/tablet_dark_default/overlays.png",
+      "diffFile": "diff/tablet_dark_default/overlays.png"
+    },
+    {
+      "key": "desktop_light_default/gantt",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 42.74,
+      "diffCount": 1147079,
+      "totalPixels": 1755360,
+      "baselineFile": "baseline/desktop_light_default/gantt.png",
+      "diffFile": "diff/desktop_light_default/gantt.png"
+    },
+    {
+      "key": "desktop_dark_default/gantt",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 85.61,
+      "diffCount": 2297858,
+      "totalPixels": 1755360,
+      "baselineFile": "baseline/desktop_dark_default/gantt.png",
+      "diffFile": "diff/desktop_dark_default/gantt.png"
+    },
+    {
+      "key": "tablet_light_default/gantt",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 29.67,
+      "diffCount": 443942,
+      "totalPixels": 1217536,
+      "baselineFile": "baseline/tablet_light_default/gantt.png",
+      "diffFile": "diff/tablet_light_default/gantt.png"
+    },
+    {
+      "key": "tablet_dark_default/gantt",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 76.97,
+      "diffCount": 1151464,
+      "totalPixels": 1217536,
+      "baselineFile": "baseline/tablet_dark_default/gantt.png",
+      "diffFile": "diff/tablet_dark_default/gantt.png"
+    },
+    {
+      "key": "desktop_light_default/canvas",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 45.19,
+      "diffCount": 7767894,
+      "totalPixels": 17189280,
+      "baselineFile": "baseline/desktop_light_default/canvas.png",
+      "diffFile": "diff/desktop_light_default/canvas.png"
+    },
+    {
+      "key": "desktop_dark_default/canvas",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 75.2,
+      "diffCount": 12925794,
+      "totalPixels": 17189280,
+      "baselineFile": "baseline/desktop_dark_default/canvas.png",
+      "diffFile": "diff/desktop_dark_default/canvas.png"
+    },
+    {
+      "key": "tablet_light_default/canvas",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 41.99,
+      "diffCount": 5254145,
+      "totalPixels": 12514304,
+      "baselineFile": "baseline/tablet_light_default/canvas.png",
+      "diffFile": "diff/tablet_light_default/canvas.png"
+    },
+    {
+      "key": "tablet_dark_default/canvas",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 65.98,
+      "diffCount": 8257282,
+      "totalPixels": 12514304,
+      "baselineFile": "baseline/tablet_dark_default/canvas.png",
+      "diffFile": "diff/tablet_dark_default/canvas.png"
+    },
+    {
+      "key": "desktop_dark_default/coverage",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_dark_default/coverage.png"
+    },
+    {
+      "key": "desktop_light_default/coverage",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_light_default/coverage.png"
+    },
+    {
+      "key": "tablet_dark_default/coverage",
+      "status": "removed",
+      "baselineFile": "baseline/tablet_dark_default/coverage.png"
+    },
+    {
+      "key": "tablet_light_default/coverage",
+      "status": "removed",
+      "baselineFile": "baseline/tablet_light_default/coverage.png"
+    }
+  ]
+}
