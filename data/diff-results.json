@@ -1,0 +1,254 @@
+{
+  "generatedAtUtc": "2026-08-13T11:05:05.672Z",
+  "against": "screenshots_2026-08-13_10-57",
+  "results": [
+    {
+      "key": "desktop_light_default/home",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_dark_default/home",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/home",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_dark_default/home",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_light_default/foundations",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_dark_default/foundations",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/foundations",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_dark_default/foundations",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_light_default/inputs",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_dark_default/inputs",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/inputs",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_dark_default/inputs",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_light_default/actions",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_dark_default/actions",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/actions",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_dark_default/actions",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_light_default/navigation",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_dark_default/navigation",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/navigation",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_dark_default/navigation",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_light_default/feedback",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_dark_default/feedback",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/feedback",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_dark_default/feedback",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_light_default/layout",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_dark_default/layout",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/layout",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_dark_default/layout",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_light_default/data-display",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_dark_default/data-display",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/data-display",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_dark_default/data-display",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_light_default/charts",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_dark_default/charts",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/charts",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_dark_default/charts",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_light_default/mermaid",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 0.02,
+      "diffCount": 1624,
+      "totalPixels": 10234080,
+      "baselineFile": "baseline/desktop_light_default/mermaid.png",
+      "diffFile": "diff/desktop_light_default/mermaid.png"
+    },
+    {
+      "key": "desktop_dark_default/mermaid",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 0.01,
+      "diffCount": 1457,
+      "totalPixels": 10234080,
+      "baselineFile": "baseline/desktop_dark_default/mermaid.png",
+      "diffFile": "diff/desktop_dark_default/mermaid.png"
+    },
+    {
+      "key": "tablet_light_default/mermaid",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 0.02,
+      "diffCount": 1490,
+      "totalPixels": 7393280,
+      "baselineFile": "baseline/tablet_light_default/mermaid.png",
+      "diffFile": "diff/tablet_light_default/mermaid.png"
+    },
+    {
+      "key": "tablet_dark_default/mermaid",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 0.02,
+      "diffCount": 1550,
+      "totalPixels": 7393280,
+      "baselineFile": "baseline/tablet_dark_default/mermaid.png",
+      "diffFile": "diff/tablet_dark_default/mermaid.png"
+    },
+    {
+      "key": "desktop_light_default/qr-code",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_dark_default/qr-code",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/qr-code",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_dark_default/qr-code",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_light_default/overlays",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_dark_default/overlays",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/overlays",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_dark_default/overlays",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_light_default/gantt",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_dark_default/gantt",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/gantt",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_dark_default/gantt",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_light_default/canvas",
+      "status": "unchanged"
+    },
+    {
+      "key": "desktop_dark_default/canvas",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/canvas",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_dark_default/canvas",
+      "status": "unchanged"
+    }
+  ]
+}
