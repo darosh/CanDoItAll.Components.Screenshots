@@ -1,0 +1,381 @@
+{
+  "generatedAtUtc": "2026-08-14T13:48:49.580Z",
+  "against": "screenshots_2026-08-13_11-03",
+  "results": [
+    {
+      "key": "tablet_light_default/home",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 46.32,
+      "diffCount": 806749,
+      "totalPixels": 1741824,
+      "baselineFile": "baseline/tablet_light_default/home.png",
+      "diffFile": "diff/tablet_light_default/home.png"
+    },
+    {
+      "key": "tablet_light_default/typography",
+      "status": "added"
+    },
+    {
+      "key": "tablet_light_default/identity",
+      "status": "added"
+    },
+    {
+      "key": "tablet_light_default/buttons",
+      "status": "added"
+    },
+    {
+      "key": "tablet_light_default/badges",
+      "status": "added"
+    },
+    {
+      "key": "tablet_light_default/forms",
+      "status": "added"
+    },
+    {
+      "key": "tablet_light_default/cards",
+      "status": "added"
+    },
+    {
+      "key": "tablet_light_default/lists",
+      "status": "added"
+    },
+    {
+      "key": "tablet_light_default/navigation",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 51.59,
+      "diffCount": 6084069,
+      "totalPixels": 11793408,
+      "baselineFile": "baseline/tablet_light_default/navigation.png",
+      "diffFile": "diff/tablet_light_default/navigation.png"
+    },
+    {
+      "key": "tablet_light_default/layout",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 35.7,
+      "diffCount": 3268506,
+      "totalPixels": 9154560,
+      "baselineFile": "baseline/tablet_light_default/layout.png",
+      "diffFile": "diff/tablet_light_default/layout.png"
+    },
+    {
+      "key": "tablet_light_default/feedback",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 13.41,
+      "diffCount": 610776,
+      "totalPixels": 4553728,
+      "baselineFile": "baseline/tablet_light_default/feedback.png",
+      "diffFile": "diff/tablet_light_default/feedback.png"
+    },
+    {
+      "key": "tablet_light_default/modals",
+      "status": "added"
+    },
+    {
+      "key": "tablet_light_default/data-display",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 41.34,
+      "diffCount": 1127377,
+      "totalPixels": 1727488,
+      "baselineFile": "baseline/tablet_light_default/data-display.png",
+      "diffFile": "diff/tablet_light_default/data-display.png"
+    },
+    {
+      "key": "tablet_light_default/data-visualization",
+      "status": "added"
+    },
+    {
+      "key": "tablet_light_default/storage",
+      "status": "added"
+    },
+    {
+      "key": "tablet_light_default/charts",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 3.82,
+      "diffCount": 90119,
+      "totalPixels": 2360320,
+      "baselineFile": "baseline/tablet_light_default/charts.png",
+      "diffFile": "diff/tablet_light_default/charts.png"
+    },
+    {
+      "key": "tablet_light_default/mermaid",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 0.03,
+      "diffCount": 2323,
+      "totalPixels": 7393280,
+      "baselineFile": "baseline/tablet_light_default/mermaid.png",
+      "diffFile": "diff/tablet_light_default/mermaid.png"
+    },
+    {
+      "key": "tablet_light_default/qr-code",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 4.53,
+      "diffCount": 70267,
+      "totalPixels": 1517568,
+      "baselineFile": "baseline/tablet_light_default/qr-code.png",
+      "diffFile": "diff/tablet_light_default/qr-code.png"
+    },
+    {
+      "key": "tablet_light_default/gantt",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 0.07,
+      "diffCount": 804,
+      "totalPixels": 1217536,
+      "baselineFile": "baseline/tablet_light_default/gantt.png",
+      "diffFile": "diff/tablet_light_default/gantt.png"
+    },
+    {
+      "key": "tablet_light_default/overlays",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 33.05,
+      "diffCount": 1043691,
+      "totalPixels": 2237440,
+      "baselineFile": "baseline/tablet_light_default/overlays.png",
+      "diffFile": "diff/tablet_light_default/overlays.png"
+    },
+    {
+      "key": "tablet_light_default/canvas",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 10.71,
+      "diffCount": 1339781,
+      "totalPixels": 12399616,
+      "baselineFile": "baseline/tablet_light_default/canvas.png",
+      "diffFile": "diff/tablet_light_default/canvas.png"
+    },
+    {
+      "key": "desktop_dark_default/actions",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_dark_default/actions.png"
+    },
+    {
+      "key": "desktop_dark_default/canvas",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_dark_default/canvas.png"
+    },
+    {
+      "key": "desktop_dark_default/charts",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_dark_default/charts.png"
+    },
+    {
+      "key": "desktop_dark_default/data-display",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_dark_default/data-display.png"
+    },
+    {
+      "key": "desktop_dark_default/feedback",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_dark_default/feedback.png"
+    },
+    {
+      "key": "desktop_dark_default/foundations",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_dark_default/foundations.png"
+    },
+    {
+      "key": "desktop_dark_default/gantt",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_dark_default/gantt.png"
+    },
+    {
+      "key": "desktop_dark_default/home",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_dark_default/home.png"
+    },
+    {
+      "key": "desktop_dark_default/inputs",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_dark_default/inputs.png"
+    },
+    {
+      "key": "desktop_dark_default/layout",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_dark_default/layout.png"
+    },
+    {
+      "key": "desktop_dark_default/mermaid",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_dark_default/mermaid.png"
+    },
+    {
+      "key": "desktop_dark_default/navigation",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_dark_default/navigation.png"
+    },
+    {
+      "key": "desktop_dark_default/overlays",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_dark_default/overlays.png"
+    },
+    {
+      "key": "desktop_dark_default/qr-code",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_dark_default/qr-code.png"
+    },
+    {
+      "key": "desktop_light_default/actions",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_light_default/actions.png"
+    },
+    {
+      "key": "desktop_light_default/canvas",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_light_default/canvas.png"
+    },
+    {
+      "key": "desktop_light_default/charts",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_light_default/charts.png"
+    },
+    {
+      "key": "desktop_light_default/data-display",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_light_default/data-display.png"
+    },
+    {
+      "key": "desktop_light_default/feedback",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_light_default/feedback.png"
+    },
+    {
+      "key": "desktop_light_default/foundations",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_light_default/foundations.png"
+    },
+    {
+      "key": "desktop_light_default/gantt",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_light_default/gantt.png"
+    },
+    {
+      "key": "desktop_light_default/home",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_light_default/home.png"
+    },
+    {
+      "key": "desktop_light_default/inputs",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_light_default/inputs.png"
+    },
+    {
+      "key": "desktop_light_default/layout",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_light_default/layout.png"
+    },
+    {
+      "key": "desktop_light_default/mermaid",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_light_default/mermaid.png"
+    },
+    {
+      "key": "desktop_light_default/navigation",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_light_default/navigation.png"
+    },
+    {
+      "key": "desktop_light_default/overlays",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_light_default/overlays.png"
+    },
+    {
+      "key": "desktop_light_default/qr-code",
+      "status": "removed",
+      "baselineFile": "baseline/desktop_light_default/qr-code.png"
+    },
+    {
+      "key": "tablet_dark_default/actions",
+      "status": "removed",
+      "baselineFile": "baseline/tablet_dark_default/actions.png"
+    },
+    {
+      "key": "tablet_dark_default/canvas",
+      "status": "removed",
+      "baselineFile": "baseline/tablet_dark_default/canvas.png"
+    },
+    {
+      "key": "tablet_dark_default/charts",
+      "status": "removed",
+      "baselineFile": "baseline/tablet_dark_default/charts.png"
+    },
+    {
+      "key": "tablet_dark_default/data-display",
+      "status": "removed",
+      "baselineFile": "baseline/tablet_dark_default/data-display.png"
+    },
+    {
+      "key": "tablet_dark_default/feedback",
+      "status": "removed",
+      "baselineFile": "baseline/tablet_dark_default/feedback.png"
+    },
+    {
+      "key": "tablet_dark_default/foundations",
+      "status": "removed",
+      "baselineFile": "baseline/tablet_dark_default/foundations.png"
+    },
+    {
+      "key": "tablet_dark_default/gantt",
+      "status": "removed",
+      "baselineFile": "baseline/tablet_dark_default/gantt.png"
+    },
+    {
+      "key": "tablet_dark_default/home",
+      "status": "removed",
+      "baselineFile": "baseline/tablet_dark_default/home.png"
+    },
+    {
+      "key": "tablet_dark_default/inputs",
+      "status": "removed",
+      "baselineFile": "baseline/tablet_dark_default/inputs.png"
+    },
+    {
+      "key": "tablet_dark_default/layout",
+      "status": "removed",
+      "baselineFile": "baseline/tablet_dark_default/layout.png"
+    },
+    {
+      "key": "tablet_dark_default/mermaid",
+      "status": "removed",
+      "baselineFile": "baseline/tablet_dark_default/mermaid.png"
+    },
+    {
+      "key": "tablet_dark_default/navigation",
+      "status": "removed",
+      "baselineFile": "baseline/tablet_dark_default/navigation.png"
+    },
+    {
+      "key": "tablet_dark_default/overlays",
+      "status": "removed",
+      "baselineFile": "baseline/tablet_dark_default/overlays.png"
+    },
+    {
+      "key": "tablet_dark_default/qr-code",
+      "status": "removed",
+      "baselineFile": "baseline/tablet_dark_default/qr-code.png"
+    },
+    {
+      "key": "tablet_light_default/actions",
+      "status": "removed",
+      "baselineFile": "baseline/tablet_light_default/actions.png"
+    },
+    {
+      "key": "tablet_light_default/foundations",
+      "status": "removed",
+      "baselineFile": "baseline/tablet_light_default/foundations.png"
+    },
+    {
+      "key": "tablet_light_default/inputs",
+      "status": "removed",
+      "baselineFile": "baseline/tablet_light_default/inputs.png"
+    }
+  ]
+}
