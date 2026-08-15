@@ -1,0 +1,126 @@
+{
+  "generatedAtUtc": "2026-08-15T16:46:33.589Z",
+  "against": "screenshots_2026-08-15_11-28",
+  "results": [
+    {
+      "key": "tablet_light_default/home",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 0.6,
+      "diffCount": 10512,
+      "totalPixels": 1741824,
+      "baselineFile": "baseline/tablet_light_default/home.png",
+      "diffFile": "diff/tablet_light_default/home.png"
+    },
+    {
+      "key": "tablet_light_default/typography",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/identity",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/buttons",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/badges",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/forms",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/cards",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/lists",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/navigation",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/layout",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/feedback",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 11.72,
+      "diffCount": 533617,
+      "totalPixels": 4291584,
+      "baselineFile": "baseline/tablet_light_default/feedback.png",
+      "diffFile": "diff/tablet_light_default/feedback.png"
+    },
+    {
+      "key": "tablet_light_default/modals",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/data-display",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/data-visualization",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 34.14,
+      "diffCount": 1477559,
+      "totalPixels": 4328448,
+      "baselineFile": "baseline/tablet_light_default/data-visualization.png",
+      "diffFile": "diff/tablet_light_default/data-visualization.png"
+    },
+    {
+      "key": "tablet_light_default/storage",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/overlays",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 19.8,
+      "diffCount": 443068,
+      "totalPixels": 1950720,
+      "baselineFile": "baseline/tablet_light_default/overlays.png",
+      "diffFile": "diff/tablet_light_default/overlays.png"
+    },
+    {
+      "key": "tablet_light_default/charts",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 44.03,
+      "diffCount": 1437727,
+      "totalPixels": 3265536,
+      "baselineFile": "baseline/tablet_light_default/charts.png",
+      "diffFile": "diff/tablet_light_default/charts.png"
+    },
+    {
+      "key": "tablet_light_default/mermaid",
+      "status": "changed",
+      "reason": "pixel-diff",
+      "diffPercentage": 59.69,
+      "diffCount": 9846023,
+      "totalPixels": 16495616,
+      "baselineFile": "baseline/tablet_light_default/mermaid.png",
+      "diffFile": "diff/tablet_light_default/mermaid.png"
+    },
+    {
+      "key": "tablet_light_default/qr-code",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/gantt",
+      "status": "unchanged"
+    },
+    {
+      "key": "tablet_light_default/canvas",
+      "status": "unchanged"
+    }
+  ]
+}
